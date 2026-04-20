@@ -3,6 +3,14 @@ venv/
 env/
 .env/
 
+# Sensitive Data
+.env
+
+# Local Databases and Indices
+*.db
+*.index
+*.pkl
+
 # Python Cache
 __pycache__/
 *.py[cod]
